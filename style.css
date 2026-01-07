@@ -1,0 +1,704 @@
+:root {
+    /* background color */
+    --primary-green: hsl(167, 44%, 69%);
+    --primary-red: hsl(7, 99%, 70%);
+    --primary-yellow: hsl(51, 100%, 49%);
+    --primary-blue: hsl(200, 99%, 67%);
+
+    /* text color */
+    --primary-blue-text: hsl(198, 62%, 26%);
+    --primary-green-text: hsl(167, 40%, 24%);
+
+    /* neutral color */
+    --grey-950: hsl(212, 27%, 19%);
+    --grey-600: hsl(213, 9%, 39%);
+    --grey-550: hsl(232, 10%, 55%);
+    --grey-400: hsl(210, 4%, 67%);
+    --white: hsl(0, 100%, 100%);
+
+    /* screen size */
+    --lg: 1440px;
+    --sm: 575px;
+
+    /* font */
+    --font-size-xs: 0.8rem;
+    --font-size-regular: 1.125rem;
+    --font-size-sm: 1.75rem;
+    --font-size-md: 2.75rem;
+    --font-size-lg: 4rem;
+
+    /* spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-regular: 1rem;
+    --spacing-sm: 2.25rem;
+    --spacing-md: 3rem;
+    --spacing-lg: 5rem;
+    --spacing-xl: 7rem;
+}
+
+/* init */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* font */
+.barlow-thin {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+.barlow-extralight {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+.barlow-light {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.barlow-regular {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.barlow-medium {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.barlow-semibold {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.barlow-bold {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.barlow-extrabold {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.barlow-black {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.barlow-thin-italic {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 100;
+    font-style: italic;
+}
+
+.barlow-extralight-italic {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 200;
+    font-style: italic;
+}
+
+.barlow-light-italic {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.barlow-regular-italic {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.barlow-medium-italic {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.barlow-semibold-italic {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.barlow-bold-italic {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.barlow-extrabold-italic {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 800;
+    font-style: italic;
+}
+
+.barlow-black-italic {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.fraunces-thin {
+    font-family: 'Fraunces', serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+.fraunces-extralight {
+    font-family: 'Fraunces', serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+.fraunces-light {
+    font-family: 'Fraunces', serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.fraunces-regular {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.fraunces-medium {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.fraunces-semibold {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.fraunces-bold {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.fraunces-extrabold {
+    font-family: 'Fraunces', serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.fraunces-black {
+    font-family: 'Fraunces', serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+/* italic */
+.fraunces-thin-italic {
+    font-family: 'Fraunces', serif;
+    font-weight: 100;
+    font-style: italic;
+}
+
+.fraunces-extralight-italic {
+    font-family: 'Fraunces', serif;
+    font-weight: 200;
+    font-style: italic;
+}
+
+.fraunces-light-italic {
+    font-family: 'Fraunces', serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.fraunces-regular-italic {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.fraunces-medium-italic {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.fraunces-semibold-italic {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.fraunces-bold-italic {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.fraunces-extrabold-italic {
+    font-family: 'Fraunces', serif;
+    font-weight: 800;
+    font-style: italic;
+}
+
+.fraunces-black-italic {
+    font-family: 'Fraunces', serif;
+    font-weight: 900;
+    font-style: italic;
+}
+
+/* containers */
+.container {
+    max-width: var(--lg);
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* font */
+.fs-regular {
+    font-size: var(--font-size-regular);
+}
+.fs-sm {
+    font-size: var(--font-size-sm);
+}
+.fs-md {
+    font-size: var(--font-size-md);
+}
+.fs-lg {
+    font-size: var(--font-size-lg);
+}
+.fs-xs {
+    font-size: var(--font-size-xs);
+}
+
+@media (max-width: 575px) {
+    .fs-regular {
+        font-size: var(--font-size-xs);
+    }
+    .fs-sm {
+        font-size: var(--font-size-regular);
+    }
+    .fs-md {
+        font-size: var(--font-size-sm);
+    }
+    .fs-lg {
+        font-size: var(--font-size-md);
+    }
+}
+
+/* padding */
+.p-regular {
+    padding: var(--spacing-regular);
+}
+.p-sm {
+    padding: var(--spacing-sm);
+}
+.p-md {
+    padding: var(--spacing-md);
+}
+.p-lg {
+    padding: var(--spacing-lg);
+}
+
+@media (max-width: 575px) {
+    .p-regular {
+        padding: var(--spacing-xs);
+    }
+    .p-sm {
+        padding: var(--spacing-regular);
+    }
+    .p-md {
+        padding: var(--spacing-sm);
+    }
+    .p-lg {
+        padding: var(--spacing-md);
+    }
+}
+
+/* margin */
+.m-regular {
+    margin: var(--spacing-regular);
+}
+.m-sm {
+    margin: var(--spacing-sm);
+}
+.m-md {
+    margin: var(--spacing-md);
+}
+.m-lg {
+    margin: var(--spacing-lg);
+}
+
+.mb-regular {
+    margin-bottom: var(--spacing-regular);
+}
+.mb-sm {
+    margin-bottom: var(--spacing-sm);
+}
+.mb-md {
+    margin-bottom: var(--spacing-md);
+}
+.mb-lg {
+    margin-bottom: var(--spacing-lg);
+}
+
+/* gap */
+.gap-regular {
+    gap: var(--spacing-regular);
+}
+.gap-sm {
+    gap: var(--spacing-sm);
+}
+.gap-md {
+    gap: var(--spacing-md);
+}
+.gap-lg {
+    gap: var(--spacing-lg);
+}
+.gap-xs {
+    gap: var(--spacing-xs);
+}
+
+/* flexbox */
+.flex {
+    display: flex;
+}
+.flex-sm {
+    display: flex;
+}
+@media (max-width: 575px) {
+    .flex-sm {
+        display: none;
+    }
+}
+.flex-column {
+    flex-direction: column;
+}
+.align-center {
+    align-items: center;
+}
+.justify-between {
+    justify-content: space-between;
+}
+.justify-center {
+    justify-content: center;
+}
+.justify-end {
+    justify-content: end;
+}
+
+/* grid */
+.grid {
+    display: grid;
+    grid-auto-rows: auto;
+}
+.items-center {
+    justify-items: center;
+}
+
+.col-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+.col-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+.col-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+@media (max-width: 1150px) {
+    .col-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 575px) {
+    .col-3 {
+        grid-template-columns: 1fr;
+    }
+    .col-2 {
+        grid-template-columns: 1fr;
+    }
+    .col-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* order */
+@media (min-width: 575px) {
+    .order-sm-1 {
+        order: 1;
+    }
+    .order-sm-2 {
+        order: 2;
+    }
+}
+
+/* width */
+.w-full {
+    width: 100%;
+}
+
+/* text */
+.text-white {
+    color: var(--white);
+}
+.text-primary {
+    color: var(--grey-950);
+}
+.text-secondary {
+    color: var(--grey-600);
+}
+.text-muted {
+    color: var(--grey-400);
+}
+.text-primary-blue {
+    color: var(--primary-blue-text);
+}
+.text-primary-green {
+    color: var(--primary-green-text);
+}
+.text-center {
+    text-align: center;
+}
+.ls-1 {
+    letter-spacing: 0.75rem;
+}
+.lh-1 {
+    line-height: 2rem;
+}
+
+/* border radius */
+.rounded-regular {
+    border-radius: var(--spacing-regular);
+}
+.rounded-sm {
+    border-radius: var(--spacing-sm);
+}
+.rounded-md {
+    border-radius: var(--spacing-md);
+}
+.rounded-lg {
+    border-radius: var(--spacing-lg);
+}
+.rounded-full {
+    border-radius: 999rem !important;
+}
+
+/* background color */
+.bg-primary-green {
+    background-color: var(--primary-green);
+}
+.bg-primary-red {
+    background-color: var(--primary-red);
+}
+.bg-primary-yellow {
+    background-color: var(--primary-yellow);
+}
+
+/* overflow */
+.overflow-hidden {
+    overflow: hidden;
+}
+
+/* button */
+.btn {
+    border: none;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: var(--font-size-regular);
+    cursor: pointer;
+    padding: var(--spacing-regular) var(--spacing-sm);
+    border-radius: var(--spacing-regular);
+}
+.btn-icon {
+    border: none;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: var(--font-size-regular);
+    cursor: pointer;
+    background-color: transparent;
+    aspect-ratio: 1 / 1;
+    height: var(--spacing-sm);
+    border-radius: 999rem;
+}
+
+/* position */
+.absolute {
+    position: absolute;
+}
+.relative {
+    position: relative;
+}
+.top-50 {
+    top: 50%;
+}
+.right-50 {
+    right: 50%;
+}
+.translate-center {
+    transform: translate(50%, -50%);
+}
+
+/* image */
+.avatar {
+    aspect-ratio: 1 / 1;
+    height: var(--spacing-lg);
+    border-radius: 999rem;
+}
+
+/* block */
+.block-sm {
+    display: block;
+}
+
+@media (max-width: 575px) {
+    .block-sm {
+        display: none;
+    }
+}
+
+.none-sm {
+    display: none;
+}
+
+@media (max-width: 575px) {
+    .none-sm {
+        display: block;
+    }
+}
+
+/* ----------------------------------- SPECIFIC CSS */
+
+/* header */
+.header {
+    background-image: url(./images/desktop/image-header.jpg);
+    background-size: cover;
+    background-position: bottom;
+    min-height: 45rem;
+    box-sizing: border-box;
+}
+@media (max-width: 575px) {
+    .header {
+        background-image: url(./images/mobile/image-header.jpg);
+    }
+}
+
+/* link */
+.link {
+    text-decoration: none;
+}
+.link-underline-yellow {
+    position: relative;
+    width: max-content;
+    line-height: 1rem;
+}
+.link-underline-yellow::before {
+    content: '';
+    height: 9px;
+    position: absolute;
+    width: calc(12px + 100%);
+    background-color: var(--primary-yellow);
+    opacity: 0.25;
+    border-radius: 999rem;
+    top: calc(100% - 5px);
+    right: 50%;
+    transform: translateX(50%);
+}
+.link-underline-red {
+    position: relative;
+    width: max-content;
+    line-height: 1rem;
+}
+.link-underline-red::before {
+    content: '';
+    height: 9px;
+    position: absolute;
+    width: calc(12px + 100%);
+    background-color: var(--primary-red);
+    opacity: 0.25;
+    border-radius: 999rem;
+    top: calc(100% - 5px);
+    right: 50%;
+    transform: translateX(50%);
+}
+
+/* square section */
+.square {
+    aspect-ratio: 1 / 1;
+    padding: var(--spacing-lg);
+    gap: var(--spacing-md);
+}
+@media (max-width: 1150px) {
+    .square {
+        padding: var(--spacing-sm);
+        gap: var(--spacing-sm);
+    }
+}
+@media (max-width: 575px) {
+    .square {
+        text-align: center;
+        align-items: center;
+    }
+}
+
+/* section transform */
+.bg-transform {
+    background-image: url(./images/desktop/image-transform.jpg);
+    background-size: cover;
+    background-position: center;
+}
+@media (max-width: 575px) {
+    .bg-transform {
+        background-image: url(./images/mobile/image-transform.jpg);
+        background-size: cover;
+    }
+}
+
+/* section stand-out */
+.bg-stand-out {
+    background-image: url(./images/desktop/image-stand-out.jpg);
+    background-size: cover;
+    background-position: center;
+}
+@media (max-width: 575px) {
+    .bg-stand-out {
+        background-image: url(./images/mobile/image-stand-out.jpg);
+        background-size: cover;
+    }
+}
+
+/* section design */
+.bg-photography {
+    background-image: url(./images/desktop/image-photography.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.bg-graphic-design {
+    background-image: url(./images/desktop/image-graphic-design.jpg);
+    background-size: cover;
+    background-position: center;
+}
+@media (max-width: 575px) {
+    .bg-photography {
+        background-image: url(./images/mobile/image-photography.jpg);
+        background-size: cover;
+    }
+    .bg-graphic-design {
+        background-image: url(./images/mobile/image-graphic-design.jpg);
+        background-size: cover;
+    }
+}

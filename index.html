@@ -1,11 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>SUNNYSIDE | WE ARE CREATIVES</title>
+
+        <!-- logo -->
+        <link rel="icon" type="image/x-icon" href="/images/logo.svg" />
+
+        <!-- font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- style -->
+        <link rel="stylesheet" href="./style.css" />
+    </head>
+    <body class="barlow-regular container">
+        <!-- header -->
+        <header class="header p-sm relative">
+            <!-- Navbar -->
+            <nav class="flex align-center justify-between mb-lg">
+                <!-- logo -->
+                <img src="./images/logo.svg" alt="SUNNYSIDE" />
+                <div class="flex-sm align-center gap-sm fs-regular">
+                    <a class="link text-white" href="#"> About </a>
+                    <a class="link text-white" href="#"> Services </a>
+                    <a class="link text-white" href="#"> Projects </a>
+                    <button class="btn fraunces-bold rounded-full">Contact</button>
+                </div>
+                <button class="none-sm btn-icon text-white">
+                    <img src="./images/icon-hamburger.svg" alt="menu" />
+                </button>
+            </nav>
+
+            <!-- headline -->
+            <h1 class="text-white text-center fraunces-black ls-1 fs-lg">WE ARE CREATIVES</h1>
+
+            <img src="images/icon-arrow-down.svg" alt="icon arrow down" class="absolute top-50 right-50 translate-center" />
+        </header>
+
+        <!-- body -->
+        <main>
+            <!-- section transform -->
+            <section class="grid col-2">
+                <div class="bg-transform order-sm-2 square"></div>
+                <div class="flex flex-column justify-center square order-sm-1">
+                    <h2 class="fraunces-black fs-md text-primary">Transform your brand</h2>
+                    <p class="fs-regular barlow-light text-secondary lh-1">
+                        We are a full-service creative agency specializing in helping brands grow fast. Engage your clients through
+                        compelling visuals that do most of the marketing for you.
+                    </p>
+                    <a class="link link-underline-yellow fraunces-black text-primary" href="#"> LEARN MORE </a>
+                </div>
+            </section>
+
+            <!-- section stand-out -->
+            <section class="grid col-2">
+                <div class="bg-stand-out square"></div>
+
+                <div class="flex flex-column square justify-center">
+                    <h2 class="fraunces-black fs-md text-primary">Stand out to the right audience</h2>
+                    <p class="fs-regular barlow-light text-secondary lh-1">
+                        Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we'll build
+                        and extend your brand in digital places.
+                    </p>
+                    <a class="link link-underline-red fraunces-black text-primary" href="#"> LEARN MORE </a>
+                </div>
+            </section>
+
+            <!-- section design -->
+            <section class="grid col-2">
+                <div class="flex flex-column justify-end square bg-graphic-design">
+                    <h2 class="fraunces-black fs-md text-primary-green text-center">Graphic Design</h2>
+                    <p class="fs-regular barlow-light text-primary-green text-center lh-1">
+                        Great design makes you memorable. We deliver artwork that underscores your brand message and captures potential
+                        clients’ attention.
+                    </p>
+                </div>
+                <div class="flex flex-column justify-end square bg-photography">
+                    <h2 class="fraunces-black fs-md text-primary text-primary-blue text-center">Photography</h2>
+                    <p class="fs-regular barlow-light text-primary-blue lh-1 text-center">
+                        Increase your credibility by getting the most stunning, high-quality photos that improve your business image.
+                    </p>
+                </div>
+            </section>
+
+            <!-- section client TESTIMONIALS -->
+            <section class="p-lg">
+                <h2 class="fraunces-bold text-center mb-lg ls-1 fs-sm text-muted">CLIENT TESTIMONIALS</h2>
+
+                <div class="grid col-3 gap-md">
+                    <!-- card testimonial -->
+                    <div class="flex flex-column align-center gap-md">
+                        <img src="./images/image-emily.jpg" alt="Emily R." class="avatar" />
+
+                        <p class="fs-regular text-secondary barlow-semibold lh-1 text-center">
+                            We put our trust in Sunnyside and they delivered, making sure our needs were met and deadlines were always hit.
+                        </p>
+
+                        <div class="flex flex-column align-center gap-xs">
+                            <p class="fs-regular text-primary fraunces-bold text-center">Emily R.</p>
+                            <p class="fs-xs text-muted barlow-regular text-center">Marketing Director</p>
+                        </div>
+                    </div>
+                    <!-- card testimonial -->
+                    <div class="flex flex-column align-center gap-md">
+                        <img src="./images/image-thomas.jpg" alt="Thomas S." class="avatar" />
+
+                        <p class="fs-regular text-secondary barlow-semibold lh-1 text-center">
+                            Sunnyside’s enthusiasm coupled with their keen interest in our brand’s success made it a satisfying and
+                            enjoyable experience.
+                        </p>
+
+                        <div class="flex flex-column align-center gap-xs">
+                            <p class="fs-regular text-primary fraunces-bold text-center">Thomas S.</p>
+                            <p class="fs-xs text-muted barlow-regular text-center">Chief Operating Officer</p>
+                        </div>
+                    </div>
+                    <!-- card testimonial -->
+                    <div class="flex flex-column align-center gap-md">
+                        <img src="./images/image-jennie.jpg" alt="Jennie F." class="avatar" />
+
+                        <p class="fs-regular text-secondary barlow-semibold lh-1 text-center">
+                            Incredible end result! Our sales increased over 400% when we worked with Sunnyside. Highly recommended!
+                        </p>
+
+                        <div class="flex flex-column align-center gap-xs">
+                            <p class="fs-regular text-primary fraunces-bold text-center">Jennie F.</p>
+                            <p class="fs-xs text-muted barlow-regular text-center">Business Owner</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- section galleries -->
+            <section class="grid col-4">
+                <img class="w-full block-sm" src="./images/desktop/image-gallery-milkbottles.jpg" alt="milk bottles" />
+                <img class="w-full block-sm" src="./images/desktop/image-gallery-orange.jpg" alt="orange" />
+                <img class="w-full block-sm" src="./images/desktop/image-gallery-cone.jpg" alt="cone" />
+                <img class="w-full block-sm" src="./images/desktop/image-gallery-sugarcubes.jpg" alt="sugar cubes" />
+                <!-- mobile -->
+                <img class="w-full none-sm" src="./images/mobile/image-gallery-milkbottles.jpg" alt="milk bottles" />
+                <img class="w-full none-sm" src="./images/mobile/image-gallery-orange.jpg" alt="orange" />
+                <img class="w-full none-sm" src="./images/mobile/image-gallery-cone.jpg" alt="cone" />
+                <img class="w-full none-sm" src="./images/mobile/image-gallery-sugar-cubes.jpg" alt="sugar cubes" />
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-primary-green p-lg">
+            <div class="barlow-bold fs-sm text-primary-green text-center mb-md">sunnyside</div>
+            <div class="flex align-center justify-center mb-lg gap-sm fs-regular">
+                <a class="link text-primary-green" href="#"> About </a>
+                <a class="link text-primary-green" href="#"> Services </a>
+                <a class="link text-primary-green" href="#"> Projects </a>
+            </div>
+            <div class="flex align-center justify-center gap-sm">
+                <a class="link text-primary-green" href="#"> <img src="./images/icon-facebook.svg" alt="facebook" /> </a>
+                <a class="link text-primary-green" href="#"> <img src="./images/icon-instagram.svg" alt="instagram" /> </a>
+                <a class="link text-primary-green" href="#"> <img src="./images/icon-twitter.svg" alt="twitter" /> </a>
+                <a class="link text-primary-green" href="#"> <img src="./images/icon-pinterest.svg" alt="pinterest" /> </a>
+            </div>
+        </footer>
+    </body>
 </html>
